@@ -6,6 +6,14 @@ A minimal, standalone visual reference for turning an event photo into informati
 
 Visual reference: https://iovado.info/event/260. The example here is entirely fictional; it is not a copy of that event's data or images.
 
+## Language
+
+Developer-facing instructions, draft/demo notices, controls and loading/error messages are
+in English. Event content, date formatting, event-page labels and missing-information
+placeholders are in Italian. The document uses `lang="en"` and the event preview uses
+`lang="it"` so assistive technology can distinguish them. Keep this separation as the
+workflow develops.
+
 ## Included
 
 - `index.html`, `style.css`, `app.js`: responsive event-page layout.

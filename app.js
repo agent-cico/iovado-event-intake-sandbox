@@ -44,10 +44,10 @@ fetch('example.json', {credentials: 'omit'})
   .then(sample => {
     render(sample); text('status', ''); el('incomplete').disabled = false;
     el('incomplete').addEventListener('change', () => render(el('incomplete').checked ? {
-      ...sample, event_subtitle: 'Esempio con informazioni mancanti da verificare', event_image_url: null,
+      ...sample, event_subtitle: null, event_image_url: null,
       occ_first_date: null, occ_last_date: null, occ_start_time: null, occ_end_time: null, timezone: null,
       all_day: null, occ_ticket: null, venue_name: null, venue_address: null, venue_city: null, venue_province: null,
       organizer_name: null, organizer_email: null, organizer_phone: null, organizer_website: null
     } : sample));
   })
-  .catch(() => text('status', 'Impossibile caricare l’esempio. Avvia un server HTTP locale come indicato nel README.'));
+  .catch(() => text('status', 'Unable to load the example. Start a local HTTP server as described in the README.'));
