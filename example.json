@@ -1,0 +1,22 @@
+{
+  "event_title": "Una sera tra musica e racconti",
+  "event_subtitle": "Esempio inventato per mostrare la pagina evento",
+  "event_description": "Un incontro immaginario con musica dal vivo e letture.\n\nTutti i nomi, i luoghi e i dettagli di questa scheda sono dati dimostrativi: non si tratta di un evento reale.",
+  "event_image_url": "placeholder.svg",
+  "tags": ["Musica", "Cultura"],
+  "occ_first_date": "2030-06-15",
+  "occ_last_date": null,
+  "occ_start_time": "18:30",
+  "occ_end_time": "20:00",
+  "timezone": "Europe/Rome",
+  "all_day": null,
+  "occ_ticket": "€12 — prezzo dimostrativo",
+  "venue_name": "Spazio Esempio (luogo inventato)",
+  "venue_address": "Via Dimostrativa 12 (indirizzo inventato)",
+  "venue_city": "Milano",
+  "venue_province": "MI",
+  "organizer_name": "Associazione Esempio (inventata)",
+  "organizer_email": "eventi@example.invalid",
+  "organizer_phone": null,
+  "organizer_website": null
+}

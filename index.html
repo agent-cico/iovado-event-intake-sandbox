@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>IoVado — pagina evento dimostrativa</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="shell"><strong>IoVado <span>· riferimento pagina evento</span></strong></header>
+  <main>
+    <aside class="notice" aria-label="Stato della dimostrazione">
+      <strong>Bozza dimostrativa · Non pubblicata come evento</strong>
+      <p>Dati inventati. Nessun caricamento di foto, estrazione AI o pubblicazione è attivo.</p>
+      <label><input id="incomplete" type="checkbox" disabled> Mostra un esempio incompleto</label>
+    </aside>
+    <p id="status" role="status">Caricamento dell’esempio…</p>
+    <article id="event" hidden>
+      <img id="hero" alt="Illustrazione dimostrativa, non una locandina reale" width="960" height="440" hidden>
+      <h1 id="title"></h1>
+      <p id="subtitle" class="subtitle"></p>
+      <ul id="tags" aria-label="Categorie"></ul>
+      <section id="description" aria-label="Descrizione"></section>
+      <div class="cards">
+        <section class="card"><h2>Data e orario</h2><p id="dates"></p><p id="times"></p><p id="timezone" class="muted"></p></section>
+        <section class="card"><h2>Luogo</h2><p id="venue"></p><p id="address"></p></section>
+        <section class="card"><h2>Ingresso</h2><p id="admission"></p></section>
+      </div>
+      <aside id="organizer" class="card"><h2>Organizzato da</h2><div id="contacts"></div></aside>
+    </article>
+  </main>
+  <footer class="shell">Riferimento autonomo per lo sviluppo · Solo dati dimostrativi</footer>
+</body>
+</html>
