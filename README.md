@@ -1,5 +1,7 @@
 # IoVado event-page reference
 
+**Start here: [Developer handoff](HANDOFF.md).**
+
 A minimal, standalone visual reference for turning an event photo into information a person can review.
 
 **This is a page layout and a field guide—not an AI application, an ingestion API, or a production integration.** The contributor chooses the extraction, storage, review workflow and deployment architecture. Replace this tiny implementation if a different stack is useful.
